@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Hasil - Trip Planner Mail</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="app.css">
+</head>
+<body data-halaman="hasil">
+
+  <header class="navbar">
+    <a href="Trip Planner Mail.html" class="logo">Trip<span>Planner</span>.</a>
+    <button class="menu-toggle" id="menuToggle" aria-label="Buka menu">&#9776;</button>
+    <nav id="navMenu">
+      <a href="Trip Planner Mail.html">Home</a>
+      <a href="destinasi.html">Destinasi</a>
+      <a href="planner.html">Planner</a>
+      <a href="hasil.html">Hasil</a>
+      <a href="itinerary.html">Itinerary</a>
+      <a href="sitemap.html">Sitemap</a>
+    </nav>
+  </header>
+
+  <main class="halaman">
+
+    <div class="blok" id="kosong" hidden>
+      <h2>Belum ada rencana</h2>
+      <p>Isi form planner dulu supaya hasilnya muncul di sini.</p>
+      <a href="planner.html" class="btn-main tautan">Ke Planner</a>
+    </div>
+
+    <div id="isiHasil" hidden>
+      <div class="kepala-halaman">
+        <p class="eyebrow gelap">Hasil Rencana</p>
+        <h1>Rencana Perjalanan ke <span id="rTujuan"></span></h1>
+      </div>
+
+      <div class="peringatan" id="peringatan" hidden></div>
+
+      <!-- 1. Ringkasan -->
+      <section class="blok">
+        <h2>Ringkasan Perjalanan</h2>
+        <div class="grid-ringkas">
+          <div><small>Tanggal</small><strong id="rTanggal"></strong></div>
+          <div><small>Durasi</small><strong id="rDurasi"></strong></div>
+          <div><small>Jumlah orang</small><strong id="rOrang"></strong></div>
+          <div><small>Pembagian</small><strong id="rPreset"></strong></div>
+          <div><small>Budget total</small><strong id="rBudget"></strong></div>
+          <div><small>Budget per orang</small><strong id="rBudgetOrang"></strong></div>
+        </div>
+      </section>
+
+      <!-- 2. Pembagian budget -->
+      <section class="blok">
+        <h2>Pembagian Budget</h2>
+        <div class="tabel-bungkus">
+          <table>
+            <thead>
+              <tr><th>Kategori</th><th>Persen</th><th>Total</th><th>Per orang</th><th>Per hari</th></tr>
+            </thead>
+            <tbody id="isiTabel"></tbody>
+            <tfoot>
+              <tr><td>Total</td><td>100%</td><td id="tTotal"></td><td id="tTotalOrang"></td><td id="tTotalHari"></td></tr>
+            </tfoot>
+          </table>
+        </div>
+        <div class="bar" id="bar"></div>
+      </section>
+
+      <!-- 3. Rekomendasi wisata -->
+      <section class="blok">
+        <h2>Rekomendasi Wisata</h2>
+        <p class="info" id="infoAktivitas"></p>
+        <ul class="list-wisata" id="listMasuk"></ul>
+
+        <div id="blokLuar">
+          <h3>Di luar budget aktivitas</h3>
+          <ul class="list-wisata redup" id="listLuar"></ul>
+        </div>
+      </section>
+
+      <div class="aksi">
+        <a href="itinerary.html" class="btn-main tautan">Lihat Itinerary</a>
+        <a href="planner.html" class="btn-ghost-gelap">Buat Rencana Baru</a>
+        <button type="button" class="btn-ghost-gelap" id="btnCetak">Cetak</button>
+      </div>
+    </div>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 Trip Planner Mail &mdash; Project UAS</p>
+  </footer>
+
+  <script src="data.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>

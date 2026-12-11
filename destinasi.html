@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Destinasi - Trip Planner Mail</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="app.css">
+</head>
+<body data-halaman="destinasi">
+
+  <header class="navbar">
+    <a href="Trip Planner Mail.html" class="logo">Trip<span>Planner</span>.</a>
+    <button class="menu-toggle" id="menuToggle" aria-label="Buka menu">&#9776;</button>
+    <nav id="navMenu">
+      <a href="Trip Planner Mail.html">Home</a>
+      <a href="destinasi.html">Destinasi</a>
+      <a href="planner.html">Planner</a>
+      <a href="hasil.html">Hasil</a>
+      <a href="itinerary.html">Itinerary</a>
+      <a href="sitemap.html">Sitemap</a>
+    </nav>
+  </header>
+
+  <main class="halaman luas">
+    <div class="kepala-halaman">
+      <p class="eyebrow gelap">Jelajahi Destinasi</p>
+      <h1>Kenali Kotanya, Pilih Wisatanya</h1>
+      <p class="sub-gelap">Pilih kota untuk membaca penjelasannya, lihat HTM tiap wisata, lalu klik wisata untuk detail lengkap.</p>
+    </div>
+
+    <div class="chip-baris" id="chipKota"></div>
+
+    <section class="blok panel-kota">
+      <div class="media lebar" id="kotaMedia"></div>
+      <div class="panel-isi">
+        <h2 id="kNama"></h2>
+        <p class="tagline" id="kTagline"></p>
+        <p id="kDeskripsi"></p>
+        <div class="grid-info kecil">
+          <div><small>Tingkat biaya</small><strong id="kBiaya"></strong></div>
+          <div><small>Jumlah wisata</small><strong id="kJumlah"></strong></div>
+          <div><small>HTM mulai dari</small><strong id="kHtm"></strong></div>
+          <div><small>Saran budget / orang / hari</small><strong id="kBatas"></strong></div>
+        </div>
+        <div class="catatan-budget" id="kBudget" hidden></div>
+      </div>
+    </section>
+
+    <div class="bar-filter">
+      <span>Jenis wisata:</span>
+      <div class="chip-baris" id="chipKategori"></div>
+    </div>
+
+    <div class="grid-kartu" id="gridWisata"></div>
+
+    <p class="catatan-kecil">HTM adalah perkiraan untuk keperluan tugas. Cek ulang di sumber resmi sebelum berangkat.</p>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 Trip Planner Mail &mdash; Project UAS</p>
+  </footer>
+
+  <script src="data.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>

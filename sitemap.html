@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sitemap - Trip Planner Mail</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="app.css">
+</head>
+<body data-halaman="sitemap">
+
+  <header class="navbar">
+    <a href="Trip Planner Mail.html" class="logo">Trip<span>Planner</span>.</a>
+    <button class="menu-toggle" id="menuToggle" aria-label="Buka menu">&#9776;</button>
+    <nav id="navMenu">
+      <a href="Trip Planner Mail.html">Home</a>
+      <a href="destinasi.html">Destinasi</a>
+      <a href="planner.html">Planner</a>
+      <a href="hasil.html">Hasil</a>
+      <a href="itinerary.html">Itinerary</a>
+      <a href="sitemap.html">Sitemap</a>
+    </nav>
+  </header>
+
+  <main class="halaman luas">
+    <div class="kepala-halaman">
+      <p class="eyebrow gelap">Struktur Website</p>
+      <h1>Sitemap Trip Planner Mail</h1>
+      <p class="sub-gelap">Peta halaman beserta alur perpindahan antarhalaman. Klik kotak untuk membuka halamannya.</p>
+    </div>
+
+    <section class="blok">
+      <h2>Struktur Halaman</h2>
+      <ul class="tree">
+        <li>
+          <a class="node root" href="Trip Planner Mail.html"><b>Home</b><small>Trip Planner Mail.html</small></a>
+          <ul>
+            <li>
+              <a class="node" href="destinasi.html"><b>Destinasi</b><small>destinasi.html</small></a>
+              <ul>
+                <li><a class="node" href="wisata.html"><b>Detail Wisata</b><small>wisata.html?kota=&amp;id=</small></a></li>
+              </ul>
+            </li>
+            <li>
+              <a class="node" href="planner.html"><b>Planner</b><small>planner.html</small></a>
+              <ul>
+                <li>
+                  <a class="node" href="hasil.html"><b>Hasil Rencana</b><small>hasil.html</small></a>
+                  <ul>
+                    <li><a class="node" href="wisata.html"><b>Detail Wisata</b><small>wisata.html?kota=&amp;id=</small></a></li>
+                    <li><a class="node" href="itinerary.html"><b>Itinerary</b><small>itinerary.html</small></a></li>
+                  </ul>
+                </li>
+              </ul>
+            </li>
+            <li><a class="node" href="sitemap.html"><b>Sitemap</b><small>sitemap.html</small></a></li>
+          </ul>
+        </li>
+      </ul>
+    </section>
+
+    <section class="blok">
+      <h2>Alur Pengguna</h2>
+      <div class="alur">
+        <span>Home</span><i>→</i>
+        <span>Planner (isi data)</span><i>→</i>
+        <span>Hasil (budget + rekomendasi)</span><i>→</i>
+        <span>Detail Wisata (video, deskripsi, HTM)</span><i>→</i>
+        <span>Itinerary</span><i>→</i>
+        <span>Cetak / Unduh</span>
+      </div>
+      <p class="catatan-kecil">Jalur alternatif: Home → Destinasi → Detail Wisata → tambah ke Itinerary.</p>
+    </section>
+
+    <section class="blok">
+      <h2>Daftar Halaman</h2>
+      <div class="tabel-bungkus">
+        <table>
+          <thead>
+            <tr><th>No</th><th>Halaman</th><th>File</th><th>Fungsi</th><th>Sumber data</th></tr>
+          </thead>
+          <tbody>
+            <tr><td>1</td><td>Home</td><td>Trip Planner Mail.html</td><td>Sambutan, cara kerja, daftar kota</td><td>data.js</td></tr>
+            <tr><td>2</td><td>Destinasi</td><td>destinasi.html</td><td>Penjelasan kota, daftar wisata + HTM, filter jenis</td><td>data.js, localStorage (rencana)</td></tr>
+            <tr><td>3</td><td>Detail Wisata</td><td>wisata.html</td><td>Video/foto, deskripsi, HTM, tips, galeri, tambah ke itinerary</td><td>data.js, localStorage</td></tr>
+            <tr><td>4</td><td>Planner</td><td>planner.html</td><td>Form input, validasi, simpan rencana</td><td>data.js</td></tr>
+            <tr><td>5</td><td>Hasil Rencana</td><td>hasil.html</td><td>Ringkasan, pembagian budget, rekomendasi wisata</td><td>localStorage (rencana)</td></tr>
+            <tr><td>6</td><td>Itinerary</td><td>itinerary.html</td><td>Jadwal per hari, total HTM, cetak/unduh</td><td>localStorage (rencana + itinerary)</td></tr>
+            <tr><td>7</td><td>Sitemap</td><td>sitemap.html</td><td>Peta struktur website</td><td>-</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section class="blok">
+      <h2>File Pendukung</h2>
+      <div class="tabel-bungkus">
+        <table>
+          <thead>
+            <tr><th>File</th><th>Isi</th></tr>
+          </thead>
+          <tbody>
+            <tr><td>style.css</td><td>Style dasar: navbar, hero, kartu, footer</td></tr>
+            <tr><td>app.css</td><td>Style halaman planner, hasil, destinasi, detail, itinerary, sitemap</td></tr>
+            <tr><td>data.js</td><td>Data kota, wisata, HTM, preset budget, batas harian</td></tr>
+            <tr><td>script.js</td><td>Semua logika: hitung budget, rekomendasi, itinerary, tampilan</td></tr>
+            <tr><td>Img/ dan Video/</td><td>Folder aset foto dan video</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 Trip Planner Mail &mdash; Project UAS</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Planner - Trip Planner Mail</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="app.css">
+</head>
+<body data-halaman="planner">
+
+  <header class="navbar">
+    <a href="Trip Planner Mail.html" class="logo">Trip<span>Planner</span>.</a>
+    <button class="menu-toggle" id="menuToggle" aria-label="Buka menu">&#9776;</button>
+    <nav id="navMenu">
+      <a href="Trip Planner Mail.html">Home</a>
+      <a href="destinasi.html">Destinasi</a>
+      <a href="planner.html">Planner</a>
+      <a href="hasil.html">Hasil</a>
+      <a href="itinerary.html">Itinerary</a>
+      <a href="sitemap.html">Sitemap</a>
+    </nav>
+  </header>
+
+  <main class="halaman">
+    <div class="kepala-halaman">
+      <p class="eyebrow gelap">Langkah 1 dari 2</p>
+      <h1>Buat Rencana Perjalanan</h1>
+      <p class="sub-gelap">Isi data perjalananmu, sistem akan membagi budget dan merekomendasikan wisata.</p>
+    </div>
+
+    <form class="planner-card lebar" id="formPlanner">
+
+      <div class="row">
+        <div>
+          <label for="tujuan">Tujuan</label>
+          <select id="tujuan" required>
+            <option value="">-- Pilih kota --</option>
+          </select>
+        </div>
+        <div>
+          <label for="kategori">Jenis wisata</label>
+          <select id="kategori">
+            <option value="">Semua</option>
+            <option value="alam">Alam</option>
+            <option value="sejarah">Sejarah</option>
+            <option value="budaya">Budaya</option>
+            <option value="kota">Kota</option>
+          </select>
+        </div>
+      </div>
+
+      <div class="row">
+        <div>
+          <label for="berangkat">Berangkat</label>
+          <input type="date" id="berangkat" required>
+        </div>
+        <div>
+          <label for="pulang">Pulang</label>
+          <input type="date" id="pulang" required>
+        </div>
+      </div>
+
+      <div class="row">
+        <div>
+          <label for="orang">Jumlah Orang</label>
+          <input type="number" id="orang" min="1" value="1" required>
+        </div>
+        <div>
+          <label for="budget">Budget Total (Rp)</label>
+          <input type="number" id="budget" min="0" step="50000" placeholder="3000000" required>
+        </div>
+      </div>
+
+      <label>Pembagian budget</label>
+      <div class="preset-grup">
+        <label class="preset">
+          <input type="radio" name="preset" value="hemat">
+          <span><strong>Hemat</strong><small>Makan besar, penginapan kecil</small></span>
+        </label>
+        <label class="preset">
+          <input type="radio" name="preset" value="standar" checked>
+          <span><strong>Standar</strong><small>Seimbang</small></span>
+        </label>
+        <label class="preset">
+          <input type="radio" name="preset" value="nyaman">
+          <span><strong>Nyaman</strong><small>Penginapan lebih besar</small></span>
+        </label>
+      </div>
+
+      <button type="submit" class="btn-main">Lihat Hasil Rencana</button>
+      <p class="hasil error" id="pesan"></p>
+    </form>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 Trip Planner Mail &mdash; Project UAS</p>
+  </footer>
+
+  <script src="data.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>

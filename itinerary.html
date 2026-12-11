@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Itinerary - Trip Planner Mail</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="app.css">
+</head>
+<body data-halaman="itinerary">
+
+  <header class="navbar">
+    <a href="Trip Planner Mail.html" class="logo">Trip<span>Planner</span>.</a>
+    <button class="menu-toggle" id="menuToggle" aria-label="Buka menu">&#9776;</button>
+    <nav id="navMenu">
+      <a href="Trip Planner Mail.html">Home</a>
+      <a href="destinasi.html">Destinasi</a>
+      <a href="planner.html">Planner</a>
+      <a href="hasil.html">Hasil</a>
+      <a href="itinerary.html">Itinerary</a>
+      <a href="sitemap.html">Sitemap</a>
+    </nav>
+  </header>
+
+  <main class="halaman">
+
+    <div class="blok" id="kosong" hidden>
+      <h2>Belum ada rencana</h2>
+      <p>Isi form planner dulu supaya itinerary bisa disusun.</p>
+      <a href="planner.html" class="btn-main tautan">Ke Planner</a>
+    </div>
+
+    <div id="isiItin" hidden>
+      <div class="kepala-halaman">
+        <p class="eyebrow gelap">Itinerary</p>
+        <h1>Itinerary ke <span id="iTujuan"></span></h1>
+        <p class="sub-gelap" id="iRingkas"></p>
+        <p class="hanya-cetak">Dibuat dengan Trip Planner Mail</p>
+      </div>
+
+      <div class="aksi no-print">
+        <button type="button" class="btn-main kecil" id="btnCetak">Cetak / Simpan PDF</button>
+        <button type="button" class="btn-ghost-gelap" id="btnUnduh">Unduh .txt</button>
+        <button type="button" class="btn-ghost-gelap" id="btnAuto">Susun ulang otomatis</button>
+      </div>
+
+      <div class="peringatan" id="itinPeringatan" hidden></div>
+
+      <section class="blok no-print">
+        <h2>Tambah Wisata</h2>
+        <div class="baris-tambah">
+          <select id="pilihTambah" aria-label="Pilih wisata"></select>
+          <button type="button" class="btn-main kecil" id="btnTambah">Tambah</button>
+        </div>
+      </section>
+
+      <div id="hariWadah"></div>
+
+      <section class="blok" id="blokSisa" hidden>
+        <h2>Belum Terjadwal</h2>
+        <p class="info">Satu hari maksimal 4 wisata, jadi wisata ini belum masuk jadwal:</p>
+        <ul class="tips" id="listSisa"></ul>
+      </section>
+
+      <section class="blok">
+        <h2>Ringkasan Biaya Aktivitas</h2>
+        <div class="grid-info kecil">
+          <div><small>Total HTM / orang</small><strong id="tHtmOrang"></strong></div>
+          <div><small>Total HTM semua orang</small><strong id="tHtmSemua"></strong></div>
+          <div><small>Budget aktivitas / orang</small><strong id="tAkt"></strong></div>
+          <div><small id="labelSisa">Sisa budget aktivitas / orang</small><strong id="tSisa"></strong></div>
+        </div>
+        <p class="catatan-kecil">Hanya HTM. Transport, penginapan, dan makan sudah punya pos budget sendiri. HTM adalah perkiraan.</p>
+      </section>
+    </div>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 Trip Planner Mail &mdash; Project UAS</p>
+  </footer>
+
+  <script src="data.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>

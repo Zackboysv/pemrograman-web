@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Trip Planner Mail</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="app.css">
+</head>
+<body data-halaman="home">
+
+  <header class="navbar">
+    <a href="Trip Planner Mail.html" class="logo">Trip<span>Planner</span>.</a>
+    <button class="menu-toggle" id="menuToggle" aria-label="Buka menu">&#9776;</button>
+    <nav id="navMenu">
+      <a href="Trip Planner Mail.html">Home</a>
+      <a href="destinasi.html">Destinasi</a>
+      <a href="planner.html">Planner</a>
+      <a href="hasil.html">Hasil</a>
+      <a href="itinerary.html">Itinerary</a>
+      <a href="sitemap.html">Sitemap</a>
+    </nav>
+  </header>
+
+  <section class="hero" id="home">
+    <div class="blob blob-1"></div>
+    <div class="blob blob-2"></div>
+
+    <div class="hero-text">
+      <p class="eyebrow">Rencanakan liburanmu</p>
+      <h1>Atur Perjalananmu <br>Jadi <span>Lebih Mudah</span></h1>
+      <p class="sub">
+        Pilih tujuan, tentukan tanggal, dan dapatkan pembagian budget
+        serta rekomendasi wisata dalam satu tempat. Liburan tanpa ribet dimulai dari sini.
+      </p>
+      <a href="planner.html" class="btn-ghost">Mulai Rencanakan &rarr;</a>
+    </div>
+
+    <!-- kartu contoh (statis, cuma pajangan) -->
+    <div class="preview-card">
+      <h3>Contoh Rencana</h3>
+      <p class="kecil">Jogja &middot; 4 hari &middot; 2 orang</p>
+      <div class="preview-baris"><span>Transport</span><span>Rp 900.000</span></div>
+      <div class="preview-baris"><span>Penginapan</span><span>Rp 1.050.000</span></div>
+      <div class="preview-baris"><span>Makan</span><span>Rp 600.000</span></div>
+      <div class="preview-baris"><span>Aktivitas</span><span>Rp 450.000</span></div>
+      <div class="preview-baris"><span>Total</span><span>Rp 3.000.000</span></div>
+    </div>
+  </section>
+
+  <section class="fitur" id="fitur">
+    <h2>Gimana cara kerjanya?</h2>
+    <div class="cards">
+      <article class="card">
+        <div class="icon">&#128205;</div>
+        <h3>1. Isi Data</h3>
+        <p>Pilih kota tujuan, tanggal, jumlah orang, dan budget totalmu.</p>
+      </article>
+      <article class="card">
+        <div class="icon">&#128176;</div>
+        <h3>2. Atur Pembagian</h3>
+        <p>Pilih pembagian Hemat, Standar, atau Nyaman untuk budgetmu.</p>
+      </article>
+      <article class="card">
+        <div class="icon">&#128467;</div>
+        <h3>3. Lihat Hasil</h3>
+        <p>Dapat rincian budget dan rekomendasi wisata sesuai budget aktivitas.</p>
+      </article>
+    </div>
+  </section>
+
+    <section class="fitur kota-section" id="destinasi">
+    <h2>Destinasi yang Tersedia</h2>
+    <p class="sub-tengah">Pilih salah satu kota untuk melihat wisata, HTM, dan tipsnya.</p>
+    <div class="grid-kota" id="kartuKota"></div>
+  </section>
+
+  <footer id="tentang">
+    <p>&copy; 2026 Trip Planner Mail &mdash; Project UAS</p>
+  </footer>
+
+  <script src="data.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>

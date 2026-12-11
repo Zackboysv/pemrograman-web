@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Detail Wisata - Trip Planner Mail</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="app.css">
+</head>
+<body data-halaman="wisata">
+
+  <header class="navbar">
+    <a href="Trip Planner Mail.html" class="logo">Trip<span>Planner</span>.</a>
+    <button class="menu-toggle" id="menuToggle" aria-label="Buka menu">&#9776;</button>
+    <nav id="navMenu">
+      <a href="Trip Planner Mail.html">Home</a>
+      <a href="destinasi.html">Destinasi</a>
+      <a href="planner.html">Planner</a>
+      <a href="hasil.html">Hasil</a>
+      <a href="itinerary.html">Itinerary</a>
+      <a href="sitemap.html">Sitemap</a>
+    </nav>
+  </header>
+
+  <main class="halaman luas">
+
+    <div class="blok" id="kosong" hidden>
+      <h2>Wisata tidak ditemukan</h2>
+      <p>Buka wisata lewat halaman Destinasi atau hasil rencana supaya alamatnya benar.</p>
+      <a href="destinasi.html" class="btn-main tautan">Ke Destinasi</a>
+    </div>
+
+    <article id="isiWisata" hidden>
+      <div class="remah no-print" id="remah"></div>
+
+      <!-- 1. Kotak video / foto di awal -->
+      <div class="media" id="media"></div>
+
+      <!-- 2. Judul + tombol -->
+      <div class="judul-wisata">
+        <div>
+          <div class="kartu-atas">
+            <span class="badge" id="wBadge"></span>
+            <span class="lokasi" id="wKota"></span>
+          </div>
+          <h1 id="wNama"></h1>
+        </div>
+        <div class="aksi-judul no-print">
+          <button type="button" class="btn-main kecil" id="btnItin"></button>
+          <a class="btn-ghost-gelap" id="linkMaps" target="_blank" rel="noopener">Lihat di Maps</a>
+        </div>
+      </div>
+      <p class="pesan-kecil no-print" id="pesanItin" hidden></p>
+
+      <!-- 3. Info singkat + HTM -->
+      <div class="grid-info">
+        <div><small>HTM (per orang)</small><strong id="wHtm"></strong></div>
+        <div><small>Waktu terbaik</small><strong id="wWaktu"></strong></div>
+        <div><small>Lama kunjungan</small><strong id="wLama"></strong></div>
+        <div><small>Biaya kota</small><strong id="wBiaya"></strong></div>
+      </div>
+      <div class="catatan-budget" id="catatanBudget" hidden></div>
+
+      <!-- 4. Deskripsi + tips -->
+      <section class="blok">
+        <h2>Tentang Tempat Ini</h2>
+        <p class="isi-teks" id="wDeskripsi"></p>
+      </section>
+
+      <section class="blok">
+        <h2>Tips Berkunjung</h2>
+        <ul class="tips" id="wTips"></ul>
+      </section>
+
+      <!-- 6. Wisata lain -->
+      <section class="blok no-print">
+        <h2>Wisata Lain di <span id="wKota2"></span></h2>
+        <div class="grid-kartu" id="wLain"></div>
+      </section>
+
+      <p class="catatan-kecil">HTM adalah perkiraan untuk keperluan tugas. Cek ulang di sumber resmi sebelum berangkat.</p>
+    </article>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 Trip Planner Mail &mdash; Project UAS</p>
+  </footer>
+
+  <script src="data.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
